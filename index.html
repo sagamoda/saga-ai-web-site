@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saga</title>
+<meta name="claude:search" content="Site institucional da Saga, empresa que cria a Sofia, uma agente de IA que atende clientes de lojas de material elétrico, hidráulico e de incêndio por mensagem. A página apresenta a Sofia, como ela funciona, a segurança das respostas e o papel do vendedor, com uma conversa de exemplo no topo. Visual editorial com títulos serifados grandes, fundo claro e faixas em verde profundo, no estilo de sites de empresas de IA.">
+<meta name="description" content="A Saga cria a Sofia, agente de IA que atende os pedidos da sua loja de material por mensagem: entende texto, voz, foto e PDF, busca no seu catálogo e monta o orçamento para o vendedor aprovar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e3b2e'/%3E%3Cpath d='M9 20c2 3 12 3 13-1s-12-3-12-8 10-5 12-2' fill='none' stroke='%23d4f26a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#topo" aria-label="Saga, início">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M9 20c2 3 12 3 13-1s-12-3-12-8 10-5 12-2"/></svg>
+    <span>saga</span>
+  </a>
+  <nav id="menu">
+    <a href="#sofia">Sofia</a>
+    <a href="#como">Como funciona</a>
+    <a href="#confianca">Confiança</a>
+    <a href="#vendedor">Para o vendedor</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+  <a class="btn small" href="#contato">Fale com a gente</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="topo">
+
+<section class="hero band">
+  <div class="hero-text">
+    <p class="kicker">Conheça a Sofia, da Saga</p>
+    <h1>O balcão da sua loja, aberto em cada conversa.</h1>
+    <p class="lead">A Sofia é a agente de IA que atende os pedidos da sua loja de material elétrico, hidráulico e de incêndio. Ela entende o que o cliente escreve, fala ou fotografa, encontra os itens no seu catálogo e entrega o orçamento pronto para o vendedor aprovar.</p>
+    <div class="ctas">
+      <a class="btn" href="#contato">Quero a Sofia na minha loja</a>
+      <a class="btn ghost" href="#como">Ver como funciona</a>
+    </div>
+  </div>
+
+  <figure class="phone" aria-label="Exemplo de conversa com a Sofia">
+    <div class="phone-top">
+      <span class="avatar">S</span>
+      <div><b>Sofia</b><small>atendimento da loja</small></div>
+    </div>
+    <div class="chat" id="chat">
+      <p class="msg me">Bom dia! Preciso de 3 rolos de fio 2,5 vermelho e 10 disjuntor bipolar 32A curva C</p>
+      <p class="msg me audio"><span class="wave"></span> 0:07</p>
+      <div class="msg her">
+        Bom dia! Separei os itens do seu pedido:
+        <ul class="items">
+          <li><span>Cabo flexível 2,5 mm² vermelho, rolo 100 m</span><em>3</em></li>
+          <li><span>Disjuntor bipolar 32 A curva C</span><em>10</em></li>
+          <li><span>Eletroduto corrugado 3/4", rolo 50 m</span><em>2</em></li>
+        </ul>
+        O eletroduto veio do seu áudio. Está tudo certo?
+      </div>
+      <p class="msg me">Isso mesmo, pode mandar</p>
+      <p class="msg her done"><span class="check"></span> Orçamento enviado ao vendedor para aprovação</p>
+    </div>
+    <figcaption>Conversa de exemplo</figcaption>
+  </figure>
+</section>
+
+<section class="strip">
+  <p>Feita para lojas de</p>
+  <ul>
+    <li>Material elétrico</li>
+    <li>Hidráulica</li>
+    <li>Detecção e alarme de incêndio</li>
+  </ul>
+</section>
+
+<section class="band" id="sofia">
+  <div class="head">
+    <h2>Seu cliente pede do jeito dele. A Sofia entende.</h2>
+    <p>Lista no papel, áudio no caminho da obra, PDF do projeto. A Sofia recebe tudo pelo mensageiro e transforma em itens do seu catálogo.</p>
+  </div>
+  <div class="grid4" id="formatos"></div>
+</section>
+
+<section class="band deep" id="como">
+  <div class="head">
+    <h2>Da mensagem ao orçamento aprovado.</h2>
+    <p>Cada etapa tem um dono claro. A IA cuida da conversa; o seu catálogo e o seu vendedor decidem o que vale.</p>
+  </div>
+  <ol class="steps" id="steps"></ol>
+</section>
+
+<section class="band" id="confianca">
+  <div class="split">
+    <div>
+      <h2>A IA conversa. Produto e preço vêm do seu sistema.</h2>
+      <p class="lead">Em venda de material, um número errado custa caro. Por isso a Sofia foi construída com uma regra simples: o modelo de linguagem nunca decide produto, preço nem quantidade.</p>
+      <ul class="rules" id="rules"></ul>
+    </div>
+    <figure class="guard" aria-label="Exemplo de validação de uma resposta">
+      <div class="guard-row">
+        <small>O modelo escreveu</small>
+        <p>"Temos sim! Fica R$ 289,90 o rolo, aproveita 😉"</p>
+      </div>
+      <div class="guard-stop">
+        <span>Recusado</span> preço, número e emoji no texto livre
+      </div>
+      <div class="guard-row ok">
+        <small>O cliente recebe</small>
+        <p>"Temos sim! Separei o item do catálogo abaixo e o vendedor confirma o valor no orçamento."</p>
+      </div>
+      <figcaption>Exemplo ilustrativo da validação</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band figures">
+  <div class="fig"><b>60</b><span>itens lidos numa única mensagem, separados em adicionados, a confirmar e não temos</span></div>
+  <div class="fig"><b>4</b><span>formatos de pedido: texto, voz, foto e PDF, inclusive escaneado</span></div>
+  <div class="fig"><b>24 h</b><span>de memória da conversa, mesmo se o sistema reiniciar</span></div>
+  <div class="fig accent"><b>0</b><span>preços escritos pela IA. Todo valor sai do catálogo ou do vendedor</span></div>
+</section>
+
+<section class="band deep" id="vendedor">
+  <div class="split">
+    <div>
+      <h2>O vendedor no controle, sem digitar o pedido.</h2>
+      <p class="lead">A Sofia faz o trabalho repetitivo e chama o vendedor quando a decisão é dele: desconto, forma de pagamento, entrega ou um item que ela não achou. Ele aprova, ajusta e envia em poucos comandos, e recebe lembretes do que está parado.</p>
+      <a class="btn light" href="#contato">Agendar uma demonstração</a>
+    </div>
+    <div class="console" aria-label="Exemplo de comandos do vendedor">
+      <div class="console-top"><i></i><i></i><i></i><span>Chat do vendedor</span></div>
+      <div id="cmds"></div>
+      <p class="note">Comandos de exemplo</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sobre">
+  <div class="split about">
+    <h2>A Saga cria agentes que trabalham no balcão de verdade.</h2>
+    <div>
+      <p>Nascemos olhando para conversas reais entre lojas de material e seus clientes: pedidos longos, nomes de produto escritos de dez jeitos, áudios gravados na obra. A Sofia é o nosso primeiro agente, feito para esse dia a dia.</p>
+      <p>Nosso jeito de construir é o mesmo em tudo: a IA faz o que faz bem, que é entender e conversar, e regras claras no código cuidam do que não pode errar. Cada comportamento é coberto por testes automáticos antes de chegar ao seu cliente.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" id="contato">
+  <div class="split">
+    <div>
+      <h2>Leve a Sofia para a sua loja.</h2>
+      <p class="lead">Conte um pouco sobre a sua operação. Mostramos a Sofia atendendo com o seu catálogo.</p>
+    </div>
+    <!-- Formspree: os envios chegam no e-mail da conta dona deste formulário -->
+    <form id="form" action="https://formspree.io/f/meakkzlk" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="Novo contato pelo site da Saga">
+      <label for="f-nome">Nome</label>
+      <input id="f-nome" name="nome" autocomplete="name" required>
+      <label for="f-loja">Loja</label>
+      <input id="f-loja" name="loja" autocomplete="organization" required>
+      <label for="f-contato">E-mail ou WhatsApp</label>
+      <input id="f-contato" name="contato" required>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <button class="btn" type="submit">Quero uma demonstração</button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="band foot">
+  <a class="logo" href="#topo" aria-label="Saga, início">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M9 20c2 3 12 3 13-1s-12-3-12-8 10-5 12-2"/></svg>
+    <span>saga</span>
+  </a>
+  <nav>
+    <a href="#sofia">Sofia</a>
+    <a href="#como">Como funciona</a>
+    <a href="#confianca">Confiança</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <p>© <span id="ano">2026</span> Saga. Todos os direitos reservados.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
